@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tomato Support</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="chat">
+    <header class="header">
+        <div class="logo">🍅</div>
+        <div>
+            <h1>Tomato Support</h1>
+            <p>Orders, refunds, tracking and policies</p>
+        </div>
+    </header>
+
+    <section id="messages" class="messages" aria-live="polite">
+        <div class="msg bot">Hi! Welcome to Tomato support. How can I help you today?</div>
+    </section>
+
+    <div class="chips">
+        <button type="button">Where is my order?</button>
+        <button type="button">I want a refund</button>
+        <button type="button">My food arrived cold</button>
+        <button type="button">Cancellation policy</button>
+    </div>
+
+    <form id="form" class="composer">
+        <textarea id="input" rows="1" placeholder="Type your message..." aria-label="Your message"></textarea>
+        <button id="send" type="submit">Send</button>
+    </form>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

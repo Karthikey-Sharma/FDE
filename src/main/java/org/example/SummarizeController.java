@@ -13,7 +13,7 @@ public class SummarizeController {
     private SummarizeService summarizeService;
 
 
-    @PostMapping("/summarize")
+    @PostMapping("/chat")
     public String summarize(@RequestBody String ticket){
         return summarizeService.summarize(ticket);
     }
